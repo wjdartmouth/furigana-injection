@@ -258,6 +258,3 @@ furigana/
 
 MIT License © 2025
 
----
-
-[Portfolio](https://yourname.dev) · [GitHub](https://github.com/yourname) · [Zenn](https://zenn.dev/yourname)
